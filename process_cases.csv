@@ -1,0 +1,601 @@
+case_id,process_type,requesting_department_id,priority,request_channel,created_at,completed_at,status,target_days,estimated_value_bdt
+BP0001,Stock Replenishment,5,High,Portal,2026-05-24 14:00:00,2026-05-28 14:00:00,Completed,3,48914.89
+BP0002,Customer Order,3,High,Manual Form,2026-02-02 15:00:00,2026-02-10 15:00:00,Completed,3,17519.26
+BP0003,Supplier Invoice,5,High,ERP,2026-04-15 17:00:00,2026-04-16 17:00:00,Completed,3,8502.04
+BP0004,Supplier Invoice,5,Critical,Portal,2026-05-07 17:00:00,,In Progress,2,2528.74
+BP0005,Customer Order,1,Critical,ERP,2026-03-22 15:00:00,2026-03-24 15:00:00,Completed,2,6856.33
+BP0006,Customer Order,6,High,Manual Form,2026-02-18 08:00:00,2026-02-22 08:00:00,Completed,3,17130.22
+BP0007,Purchase Request,5,Medium,ERP,2026-03-11 13:00:00,,In Progress,5,41692.46
+BP0008,Return Request,5,Medium,Portal,2026-09-01 13:00:00,2026-09-11 13:00:00,Completed,5,17890.25
+BP0009,Supplier Invoice,1,High,Manual Form,2026-09-27 12:00:00,2026-09-28 12:00:00,Completed,3,3640.03
+BP0010,Customer Order,3,Medium,Manual Form,2026-06-07 11:00:00,2026-06-18 11:00:00,Completed,5,8903.65
+BP0011,Purchase Request,3,High,Manual Form,2026-10-12 13:00:00,,In Progress,3,4839.29
+BP0012,Return Request,6,Medium,Manual Form,2026-04-06 13:00:00,,In Progress,5,6688.87
+BP0013,Purchase Request,4,Low,ERP,2026-05-22 15:00:00,2026-06-08 15:00:00,Completed,7,3382.13
+BP0014,Supplier Invoice,5,Medium,Manual Form,2026-02-11 10:00:00,2026-02-14 10:00:00,Completed,5,10207.37
+BP0015,Return Request,3,Medium,Portal,2026-01-31 09:00:00,2026-02-04 09:00:00,Completed,5,6016.53
+BP0016,Customer Order,2,Medium,ERP,2026-06-16 09:00:00,,In Progress,5,20112.87
+BP0017,Stock Replenishment,4,Medium,Email,2026-01-19 15:00:00,2026-01-28 15:00:00,Completed,5,16211.1
+BP0018,Return Request,1,Medium,Manual Form,2026-08-09 15:00:00,2026-08-15 15:00:00,Completed,5,10904.63
+BP0019,Return Request,5,Critical,Manual Form,2026-08-11 10:00:00,,Cancelled,2,1729.92
+BP0020,Return Request,4,Medium,Portal,2026-07-31 12:00:00,2026-08-12 12:00:00,Completed,5,6437.34
+BP0021,Customer Order,5,High,Email,2026-07-01 09:00:00,2026-07-05 09:00:00,Completed,3,11865.96
+BP0022,Customer Order,3,High,ERP,2026-08-27 14:00:00,2026-09-01 14:00:00,Completed,3,21567.24
+BP0023,Customer Order,6,High,ERP,2026-03-22 09:00:00,2026-03-27 09:00:00,Completed,3,13116.52
+BP0024,Purchase Request,6,High,Portal,2026-02-14 10:00:00,2026-02-18 10:00:00,Completed,3,8673.69
+BP0025,Return Request,5,High,ERP,2026-02-23 12:00:00,,Cancelled,3,1393.12
+BP0026,Supplier Invoice,2,Low,Manual Form,2026-01-08 17:00:00,2026-01-10 17:00:00,Completed,7,9247.6
+BP0027,Stock Replenishment,3,Low,Email,2026-01-03 10:00:00,2026-01-12 10:00:00,Completed,7,8841.48
+BP0028,Supplier Invoice,1,High,Portal,2026-02-24 11:00:00,2026-02-26 11:00:00,Completed,3,12556.69
+BP0029,Purchase Request,1,High,Email,2026-06-23 17:00:00,2026-06-24 17:00:00,Completed,3,1591.04
+BP0030,Customer Order,5,Medium,ERP,2026-04-07 08:00:00,2026-04-29 08:00:00,Completed,5,10699.27
+BP0031,Supplier Invoice,5,High,ERP,2026-01-02 17:00:00,2026-01-07 17:00:00,Completed,3,11336.3
+BP0032,Stock Replenishment,6,High,Portal,2026-03-08 16:00:00,,In Progress,3,8413.95
+BP0033,Supplier Invoice,2,Low,Manual Form,2026-10-20 13:00:00,2026-12-27 13:00:00,Completed,7,13936.09
+BP0034,Stock Replenishment,3,Medium,Portal,2026-02-16 08:00:00,2026-02-22 08:00:00,Completed,5,20600.06
+BP0035,Stock Replenishment,3,Critical,ERP,2026-07-05 16:00:00,2026-07-06 16:00:00,Completed,2,15442.21
+BP0036,Customer Order,2,Medium,Manual Form,2026-10-20 11:00:00,2026-11-04 11:00:00,Completed,5,7637.4
+BP0037,Purchase Request,1,Medium,ERP,2026-01-28 12:00:00,2026-02-09 12:00:00,Completed,5,8370.53
+BP0038,Purchase Request,3,Medium,Portal,2026-06-02 10:00:00,2026-06-04 10:00:00,Completed,5,13206.62
+BP0039,Stock Replenishment,2,High,Email,2026-10-06 17:00:00,2026-10-09 17:00:00,Completed,3,10221.06
+BP0040,Return Request,4,Medium,Email,2026-04-18 16:00:00,2026-05-01 16:00:00,Completed,5,6014.74
+BP0041,Supplier Invoice,3,Critical,ERP,2026-08-17 11:00:00,,Cancelled,2,1096.92
+BP0042,Return Request,5,High,Portal,2026-03-09 08:00:00,,In Progress,3,19378.86
+BP0043,Supplier Invoice,5,Low,Manual Form,2026-07-08 17:00:00,2026-07-16 17:00:00,Completed,7,5525.4
+BP0044,Customer Order,2,Medium,ERP,2026-10-17 08:00:00,2026-10-19 08:00:00,Completed,5,13006.53
+BP0045,Stock Replenishment,5,High,Email,2026-06-07 14:00:00,2026-06-10 14:00:00,Completed,3,12793.34
+BP0046,Customer Order,5,High,Manual Form,2026-02-18 10:00:00,,In Progress,3,35325.55
+BP0047,Stock Replenishment,3,High,Manual Form,2026-05-13 09:00:00,2026-05-14 09:00:00,Completed,3,6845.25
+BP0048,Customer Order,2,Critical,Manual Form,2026-08-27 08:00:00,2026-09-01 08:00:00,Completed,2,9116.77
+BP0049,Stock Replenishment,5,High,Portal,2026-04-07 13:00:00,2026-04-19 13:00:00,Completed,3,6433.97
+BP0050,Supplier Invoice,1,High,Email,2026-06-09 15:00:00,,Cancelled,3,6669.36
+BP0051,Return Request,2,Medium,Portal,2026-10-19 13:00:00,,In Progress,5,6204.66
+BP0052,Purchase Request,1,Medium,Email,2026-05-12 13:00:00,2026-05-13 13:00:00,Completed,5,3312.08
+BP0053,Stock Replenishment,5,High,ERP,2026-01-24 10:00:00,,In Progress,3,5854.13
+BP0054,Supplier Invoice,4,Medium,Portal,2026-05-30 15:00:00,2026-06-02 15:00:00,Completed,5,31884.78
+BP0055,Purchase Request,5,Medium,Manual Form,2026-02-13 08:00:00,2026-02-20 08:00:00,Completed,5,2249.07
+BP0056,Customer Order,5,Medium,Portal,2026-08-16 10:00:00,,In Progress,5,2075.06
+BP0057,Purchase Request,3,Medium,ERP,2026-06-01 12:00:00,2026-06-22 12:00:00,Completed,5,9984.49
+BP0058,Stock Replenishment,4,Low,Portal,2026-06-24 08:00:00,2026-07-16 08:00:00,Completed,7,4156.01
+BP0059,Stock Replenishment,1,Medium,ERP,2026-05-29 17:00:00,2026-06-13 17:00:00,Completed,5,30874.48
+BP0060,Stock Replenishment,1,Medium,ERP,2026-03-09 09:00:00,,In Progress,5,23319.46
+BP0061,Supplier Invoice,4,Low,Portal,2026-07-30 15:00:00,2026-08-01 15:00:00,Completed,7,3812.67
+BP0062,Stock Replenishment,3,Medium,ERP,2026-08-15 15:00:00,,In Progress,5,11757.45
+BP0063,Supplier Invoice,4,Medium,Email,2026-04-11 12:00:00,2026-04-24 12:00:00,Completed,5,8089.72
+BP0064,Stock Replenishment,5,Low,ERP,2026-06-14 15:00:00,2026-07-07 15:00:00,Completed,7,25617.41
+BP0065,Stock Replenishment,4,Critical,Manual Form,2026-03-10 09:00:00,2026-03-19 09:00:00,Completed,2,17844.83
+BP0066,Return Request,4,Low,Portal,2026-08-13 10:00:00,2026-08-24 10:00:00,Completed,7,4128.56
+BP0067,Customer Order,4,Medium,Manual Form,2026-04-13 11:00:00,2026-04-28 11:00:00,Completed,5,11234.65
+BP0068,Purchase Request,2,High,ERP,2026-04-15 08:00:00,2026-04-23 08:00:00,Completed,3,20516.62
+BP0069,Stock Replenishment,1,Medium,ERP,2026-06-15 12:00:00,,Cancelled,5,7314.17
+BP0070,Stock Replenishment,3,Medium,Manual Form,2026-02-06 13:00:00,2026-02-19 13:00:00,Completed,5,4651.0
+BP0071,Return Request,2,High,Portal,2026-05-27 09:00:00,2026-06-01 09:00:00,Completed,3,17692.19
+BP0072,Return Request,3,High,ERP,2026-06-10 08:00:00,2026-06-19 08:00:00,Completed,3,6871.07
+BP0073,Return Request,5,Medium,Email,2026-07-14 08:00:00,2026-07-16 08:00:00,Completed,5,4293.45
+BP0074,Stock Replenishment,2,Critical,Portal,2026-08-07 11:00:00,2026-08-15 11:00:00,Completed,2,3843.12
+BP0075,Stock Replenishment,1,Medium,Portal,2026-06-24 11:00:00,2026-07-01 11:00:00,Completed,5,17291.85
+BP0076,Supplier Invoice,2,High,Email,2026-02-15 17:00:00,2026-03-04 17:00:00,Completed,3,13267.42
+BP0077,Customer Order,2,Low,Manual Form,2026-08-13 16:00:00,2026-08-25 16:00:00,Completed,7,18946.77
+BP0078,Stock Replenishment,4,High,Manual Form,2026-03-03 10:00:00,2026-03-12 10:00:00,Completed,3,34789.42
+BP0079,Stock Replenishment,4,High,Portal,2026-07-09 08:00:00,2026-07-23 08:00:00,Completed,3,17106.78
+BP0080,Stock Replenishment,5,Medium,ERP,2026-09-09 13:00:00,2026-09-14 13:00:00,Completed,5,15850.6
+BP0081,Return Request,4,High,Manual Form,2026-05-14 08:00:00,2026-05-20 08:00:00,Completed,3,10729.47
+BP0082,Stock Replenishment,3,Medium,Manual Form,2026-09-23 17:00:00,2026-10-06 17:00:00,Completed,5,7325.5
+BP0083,Supplier Invoice,5,Medium,ERP,2026-04-16 09:00:00,2026-05-04 09:00:00,Completed,5,6844.35
+BP0084,Purchase Request,2,Medium,Portal,2026-10-15 09:00:00,2026-10-25 09:00:00,Completed,5,10782.55
+BP0085,Supplier Invoice,1,Medium,Portal,2026-03-14 12:00:00,2026-03-19 12:00:00,Completed,5,26515.91
+BP0086,Customer Order,1,Low,Email,2026-04-29 15:00:00,2026-05-09 15:00:00,Completed,7,6190.6
+BP0087,Stock Replenishment,5,High,ERP,2026-07-11 16:00:00,2026-07-15 16:00:00,Completed,3,4952.89
+BP0088,Purchase Request,3,Medium,Email,2026-02-13 16:00:00,,In Progress,5,6996.03
+BP0089,Stock Replenishment,2,Low,Email,2026-06-26 12:00:00,2026-07-13 12:00:00,Completed,7,5153.02
+BP0090,Return Request,3,Critical,Email,2026-02-23 12:00:00,2026-03-02 12:00:00,Completed,2,26643.67
+BP0091,Customer Order,1,Medium,Email,2026-06-20 12:00:00,2026-06-24 12:00:00,Completed,5,9837.39
+BP0092,Stock Replenishment,5,Critical,Portal,2026-04-27 11:00:00,,In Progress,2,17156.77
+BP0093,Stock Replenishment,3,Medium,ERP,2026-06-05 13:00:00,2026-06-16 13:00:00,Completed,5,7495.77
+BP0094,Customer Order,3,Medium,Portal,2026-08-18 12:00:00,2026-08-20 12:00:00,Completed,5,8169.67
+BP0095,Customer Order,2,Medium,Manual Form,2026-08-15 14:00:00,2026-08-25 14:00:00,Completed,5,22731.23
+BP0096,Supplier Invoice,4,Low,Email,2026-06-28 10:00:00,2026-07-30 10:00:00,Completed,7,6796.12
+BP0097,Purchase Request,3,Medium,Email,2026-07-22 14:00:00,,Cancelled,5,6458.71
+BP0098,Supplier Invoice,1,High,Portal,2026-04-25 12:00:00,2026-04-26 12:00:00,Completed,3,14777.61
+BP0099,Customer Order,1,High,ERP,2026-10-09 17:00:00,2026-10-16 17:00:00,Completed,3,15657.26
+BP0100,Purchase Request,6,Medium,ERP,2026-04-03 11:00:00,2026-04-15 11:00:00,Completed,5,16996.85
+BP0101,Supplier Invoice,6,Medium,Portal,2026-05-07 12:00:00,2026-05-15 12:00:00,Completed,5,8653.34
+BP0102,Customer Order,5,Critical,Email,2026-08-01 13:00:00,2026-08-05 13:00:00,Completed,2,3056.69
+BP0103,Return Request,2,Critical,Email,2026-01-04 16:00:00,2026-01-07 16:00:00,Completed,2,12638.01
+BP0104,Customer Order,6,Medium,Manual Form,2026-07-26 09:00:00,,In Progress,5,5822.36
+BP0105,Stock Replenishment,5,Low,Manual Form,2026-08-12 10:00:00,2026-09-01 10:00:00,Completed,7,3574.71
+BP0106,Supplier Invoice,5,High,ERP,2026-08-19 17:00:00,2026-08-21 17:00:00,Completed,3,7612.18
+BP0107,Customer Order,3,High,ERP,2026-10-05 12:00:00,,In Progress,3,62300.91
+BP0108,Stock Replenishment,2,Medium,Portal,2026-08-29 12:00:00,2026-09-26 12:00:00,Completed,5,6712.21
+BP0109,Stock Replenishment,1,Medium,Portal,2026-03-09 09:00:00,2026-03-13 09:00:00,Completed,5,21802.89
+BP0110,Stock Replenishment,6,Low,ERP,2026-01-15 11:00:00,2026-01-25 11:00:00,Completed,7,5050.49
+BP0111,Return Request,3,Medium,ERP,2026-08-29 11:00:00,2026-09-18 11:00:00,Completed,5,4803.85
+BP0112,Supplier Invoice,2,Low,Portal,2026-09-10 08:00:00,2026-09-24 08:00:00,Completed,7,52123.39
+BP0113,Purchase Request,2,Medium,Portal,2026-08-31 09:00:00,2026-09-07 09:00:00,Completed,5,6516.35
+BP0114,Return Request,4,Medium,Email,2026-09-02 12:00:00,2026-09-08 12:00:00,Completed,5,36054.46
+BP0115,Stock Replenishment,2,Medium,Manual Form,2026-02-22 15:00:00,2026-03-09 15:00:00,Completed,5,111905.49
+BP0116,Stock Replenishment,5,Low,Manual Form,2026-07-23 10:00:00,2026-07-29 10:00:00,Completed,7,8016.19
+BP0117,Customer Order,5,High,Portal,2026-04-14 14:00:00,2026-04-23 14:00:00,Completed,3,11403.73
+BP0118,Supplier Invoice,5,Medium,Manual Form,2026-09-03 12:00:00,2026-09-19 12:00:00,Completed,5,14526.83
+BP0119,Customer Order,3,High,Portal,2026-08-07 13:00:00,,Cancelled,3,10596.69
+BP0120,Customer Order,4,Medium,Portal,2026-05-11 10:00:00,2026-06-01 10:00:00,Completed,5,5003.26
+BP0121,Return Request,4,Medium,Portal,2026-05-16 11:00:00,,In Progress,5,4130.91
+BP0122,Stock Replenishment,4,High,Manual Form,2026-05-25 09:00:00,2026-06-13 09:00:00,Completed,3,3337.24
+BP0123,Customer Order,1,Low,ERP,2026-04-20 13:00:00,,In Progress,7,51505.27
+BP0124,Purchase Request,3,Medium,Portal,2026-05-30 17:00:00,2026-06-07 17:00:00,Completed,5,10048.64
+BP0125,Return Request,1,High,Portal,2026-01-26 14:00:00,2026-02-03 14:00:00,Completed,3,1137.91
+BP0126,Purchase Request,3,High,ERP,2026-07-23 10:00:00,2026-07-24 10:00:00,Completed,3,9831.79
+BP0127,Purchase Request,2,Low,ERP,2026-04-26 10:00:00,2026-05-10 10:00:00,Completed,7,6576.99
+BP0128,Supplier Invoice,1,High,Portal,2026-03-01 15:00:00,2026-03-04 15:00:00,Completed,3,9582.81
+BP0129,Supplier Invoice,1,High,Manual Form,2026-10-02 14:00:00,2026-10-08 14:00:00,Completed,3,7885.03
+BP0130,Return Request,4,Medium,ERP,2026-07-15 12:00:00,2026-07-31 12:00:00,Completed,5,2171.58
+BP0131,Stock Replenishment,2,Medium,Email,2026-03-26 11:00:00,2026-04-07 11:00:00,Completed,5,22087.81
+BP0132,Return Request,6,Medium,Portal,2026-08-22 12:00:00,2026-08-24 12:00:00,Completed,5,5999.92
+BP0133,Customer Order,4,Medium,Manual Form,2026-07-16 13:00:00,2026-07-26 13:00:00,Completed,5,28158.36
+BP0134,Customer Order,3,Critical,Manual Form,2026-02-01 13:00:00,2026-02-07 13:00:00,Completed,2,22630.36
+BP0135,Customer Order,4,Medium,Portal,2026-03-13 11:00:00,2026-04-10 11:00:00,Completed,5,3818.93
+BP0136,Supplier Invoice,1,Medium,Portal,2026-02-02 13:00:00,2026-02-23 13:00:00,Completed,5,5220.11
+BP0137,Purchase Request,6,Medium,Email,2026-08-12 16:00:00,2026-08-13 16:00:00,Completed,5,5647.25
+BP0138,Stock Replenishment,3,High,Manual Form,2026-09-13 11:00:00,2026-09-22 11:00:00,Completed,3,8939.16
+BP0139,Stock Replenishment,5,Medium,Email,2026-07-13 10:00:00,2026-07-24 10:00:00,Completed,5,45814.13
+BP0140,Customer Order,1,Low,Portal,2026-03-16 12:00:00,2026-03-25 12:00:00,Completed,7,11041.53
+BP0141,Stock Replenishment,3,Medium,Email,2026-07-06 14:00:00,2026-07-10 14:00:00,Completed,5,8579.6
+BP0142,Stock Replenishment,3,Low,ERP,2026-06-19 15:00:00,2026-07-03 15:00:00,Completed,7,17345.37
+BP0143,Stock Replenishment,6,High,Manual Form,2026-07-12 08:00:00,2026-07-16 08:00:00,Completed,3,2369.94
+BP0144,Customer Order,4,High,Email,2026-05-11 08:00:00,2026-05-13 08:00:00,Completed,3,23679.8
+BP0145,Purchase Request,3,Medium,Portal,2026-06-03 09:00:00,2026-06-07 09:00:00,Completed,5,21727.48
+BP0146,Customer Order,2,Medium,ERP,2026-04-26 09:00:00,2026-05-04 09:00:00,Completed,5,11946.96
+BP0147,Return Request,2,Medium,ERP,2026-01-11 08:00:00,2026-01-12 08:00:00,Completed,5,19793.19
+BP0148,Return Request,3,Low,Manual Form,2026-08-03 08:00:00,2026-08-07 08:00:00,Completed,7,12734.05
+BP0149,Return Request,3,Low,Email,2026-03-01 14:00:00,2026-03-07 14:00:00,Completed,7,7108.99
+BP0150,Stock Replenishment,1,Medium,Email,2026-05-16 09:00:00,,In Progress,5,68731.19
+BP0151,Stock Replenishment,5,Low,Manual Form,2026-05-16 11:00:00,2026-05-19 11:00:00,Completed,7,18109.67
+BP0152,Supplier Invoice,6,Critical,Email,2026-08-14 12:00:00,2026-08-17 12:00:00,Completed,2,21820.04
+BP0153,Return Request,1,Critical,Email,2026-07-28 16:00:00,2026-08-01 16:00:00,Completed,2,18401.42
+BP0154,Purchase Request,4,Medium,Manual Form,2026-05-21 13:00:00,2026-05-25 13:00:00,Completed,5,16018.77
+BP0155,Customer Order,1,Critical,ERP,2026-07-26 12:00:00,2026-07-30 12:00:00,Completed,2,13217.28
+BP0156,Return Request,4,Medium,Manual Form,2026-05-07 17:00:00,2026-05-15 17:00:00,Completed,5,5543.28
+BP0157,Customer Order,2,Medium,Manual Form,2026-01-17 08:00:00,2026-01-29 08:00:00,Completed,5,5986.57
+BP0158,Stock Replenishment,4,High,Manual Form,2026-07-16 09:00:00,2026-07-24 09:00:00,Completed,3,6953.14
+BP0159,Return Request,5,Medium,Email,2026-01-19 15:00:00,2026-01-23 15:00:00,Completed,5,21584.4
+BP0160,Purchase Request,5,High,Manual Form,2026-04-30 15:00:00,2026-05-02 15:00:00,Completed,3,156880.1
+BP0161,Supplier Invoice,1,Critical,ERP,2026-05-20 17:00:00,2026-05-21 17:00:00,Completed,2,3983.53
+BP0162,Stock Replenishment,6,Medium,Portal,2026-09-30 13:00:00,2026-10-13 13:00:00,Completed,5,4435.28
+BP0163,Supplier Invoice,2,High,Portal,2026-10-08 08:00:00,2026-10-13 08:00:00,Completed,3,135512.73
+BP0164,Purchase Request,1,Low,ERP,2026-07-24 13:00:00,,In Progress,7,11821.86
+BP0165,Stock Replenishment,4,Low,Email,2026-10-10 13:00:00,2026-11-01 13:00:00,Completed,7,7262.52
+BP0166,Supplier Invoice,3,High,Manual Form,2026-03-02 10:00:00,2026-03-06 10:00:00,Completed,3,27586.09
+BP0167,Supplier Invoice,5,Low,Manual Form,2026-04-22 15:00:00,2026-05-06 15:00:00,Completed,7,13311.97
+BP0168,Customer Order,5,Low,ERP,2026-04-01 10:00:00,2026-04-12 10:00:00,Completed,7,24280.46
+BP0169,Supplier Invoice,2,Low,Email,2026-04-19 14:00:00,,In Progress,7,8575.52
+BP0170,Stock Replenishment,6,High,Portal,2026-06-07 10:00:00,2026-06-20 10:00:00,Completed,3,4186.68
+BP0171,Supplier Invoice,2,Medium,Portal,2026-09-16 09:00:00,2026-09-25 09:00:00,Completed,5,12037.97
+BP0172,Return Request,3,Low,ERP,2026-01-07 14:00:00,2026-01-22 14:00:00,Completed,7,7056.25
+BP0173,Return Request,2,High,Email,2026-10-22 15:00:00,2026-11-06 15:00:00,Completed,3,15226.59
+BP0174,Return Request,6,Medium,ERP,2026-02-09 17:00:00,2026-02-12 17:00:00,Completed,5,12820.13
+BP0175,Supplier Invoice,2,Medium,Email,2026-05-14 10:00:00,,In Progress,5,2462.54
+BP0176,Return Request,1,Low,Portal,2026-04-15 10:00:00,2026-04-18 10:00:00,Completed,7,12306.3
+BP0177,Supplier Invoice,3,Low,ERP,2026-05-12 13:00:00,2026-05-28 13:00:00,Completed,7,16569.5
+BP0178,Purchase Request,6,High,Email,2026-01-02 12:00:00,2026-01-10 12:00:00,Completed,3,11147.63
+BP0179,Customer Order,6,Medium,Email,2026-05-11 17:00:00,2026-05-20 17:00:00,Completed,5,17927.37
+BP0180,Return Request,5,Low,Email,2026-07-24 11:00:00,2026-08-04 11:00:00,Completed,7,13505.35
+BP0181,Supplier Invoice,6,Critical,Email,2026-05-05 12:00:00,2026-05-11 12:00:00,Completed,2,5073.04
+BP0182,Return Request,6,Low,Manual Form,2026-08-13 09:00:00,2026-08-28 09:00:00,Completed,7,28473.47
+BP0183,Supplier Invoice,3,Medium,Portal,2026-04-27 17:00:00,2026-05-10 17:00:00,Completed,5,9960.59
+BP0184,Stock Replenishment,2,Low,Email,2026-01-23 16:00:00,2026-01-30 16:00:00,Completed,7,12060.39
+BP0185,Stock Replenishment,5,High,ERP,2026-03-27 10:00:00,2026-04-02 10:00:00,Completed,3,4270.43
+BP0186,Return Request,4,High,ERP,2026-03-08 11:00:00,2026-04-18 11:00:00,Completed,3,25965.88
+BP0187,Purchase Request,3,Medium,Portal,2026-03-08 14:00:00,2026-03-14 14:00:00,Completed,5,12714.93
+BP0188,Return Request,1,High,ERP,2026-05-26 11:00:00,2026-05-30 11:00:00,Completed,3,9760.05
+BP0189,Supplier Invoice,5,High,Manual Form,2026-08-23 14:00:00,2026-08-24 14:00:00,Completed,3,4146.41
+BP0190,Customer Order,2,Medium,Portal,2026-07-26 16:00:00,2026-07-27 16:00:00,Completed,5,3063.42
+BP0191,Return Request,6,High,Manual Form,2026-03-20 15:00:00,2026-03-23 15:00:00,Completed,3,7487.44
+BP0192,Supplier Invoice,2,Medium,Email,2026-04-07 13:00:00,2026-04-16 13:00:00,Completed,5,13167.77
+BP0193,Stock Replenishment,1,Low,Portal,2026-09-07 14:00:00,2026-09-25 14:00:00,Completed,7,39542.96
+BP0194,Purchase Request,5,Medium,Email,2026-10-10 13:00:00,2026-10-11 13:00:00,Completed,5,10551.95
+BP0195,Purchase Request,1,Medium,Email,2026-05-16 11:00:00,,In Progress,5,24377.4
+BP0196,Stock Replenishment,2,Medium,Manual Form,2026-01-17 14:00:00,2026-01-25 14:00:00,Completed,5,13943.75
+BP0197,Stock Replenishment,4,Critical,Portal,2026-03-19 11:00:00,2026-03-21 11:00:00,Completed,2,8985.66
+BP0198,Purchase Request,5,Medium,Manual Form,2026-07-03 14:00:00,2026-07-04 14:00:00,Completed,5,20394.9
+BP0199,Supplier Invoice,2,Medium,Manual Form,2026-09-26 15:00:00,2026-10-02 15:00:00,Completed,5,9517.86
+BP0200,Stock Replenishment,2,Low,Portal,2026-07-12 08:00:00,2026-07-24 08:00:00,Completed,7,4533.86
+BP0201,Purchase Request,5,Low,Email,2026-01-16 08:00:00,2026-01-21 08:00:00,Completed,7,8038.03
+BP0202,Purchase Request,6,Medium,ERP,2026-05-06 10:00:00,2026-05-24 10:00:00,Completed,5,12218.91
+BP0203,Supplier Invoice,3,Medium,Manual Form,2026-09-25 16:00:00,,Cancelled,5,9914.16
+BP0204,Return Request,1,Medium,Email,2026-03-26 17:00:00,2026-04-17 17:00:00,Completed,5,30176.41
+BP0205,Supplier Invoice,1,Medium,Portal,2026-01-26 16:00:00,2026-01-30 16:00:00,Completed,5,6750.24
+BP0206,Stock Replenishment,2,Low,Portal,2026-04-12 14:00:00,2026-05-08 14:00:00,Completed,7,2034.85
+BP0207,Purchase Request,1,Low,Portal,2026-04-05 12:00:00,2026-04-12 12:00:00,Completed,7,4911.14
+BP0208,Customer Order,4,Medium,ERP,2026-10-07 12:00:00,2026-10-09 12:00:00,Completed,5,5418.1
+BP0209,Supplier Invoice,1,Medium,Portal,2026-09-03 09:00:00,2026-09-05 09:00:00,Completed,5,40808.19
+BP0210,Purchase Request,3,Medium,ERP,2026-06-30 08:00:00,2026-07-09 08:00:00,Completed,5,17508.74
+BP0211,Customer Order,5,Critical,Manual Form,2026-07-04 13:00:00,2026-07-09 13:00:00,Completed,2,38179.58
+BP0212,Supplier Invoice,4,Critical,Email,2026-06-21 15:00:00,2026-06-27 15:00:00,Completed,2,9451.65
+BP0213,Customer Order,2,Medium,Email,2026-01-08 16:00:00,2026-01-19 16:00:00,Completed,5,7682.51
+BP0214,Return Request,5,Medium,ERP,2026-05-14 10:00:00,,In Progress,5,14044.12
+BP0215,Purchase Request,5,Medium,Email,2026-03-07 14:00:00,,Cancelled,5,14829.84
+BP0216,Customer Order,5,Medium,Email,2026-10-06 14:00:00,2026-10-15 14:00:00,Completed,5,4671.17
+BP0217,Stock Replenishment,1,Medium,Portal,2026-07-04 14:00:00,2026-07-13 14:00:00,Completed,5,8847.94
+BP0218,Supplier Invoice,1,Medium,Manual Form,2026-09-19 10:00:00,2026-09-30 10:00:00,Completed,5,5635.81
+BP0219,Return Request,6,Low,Email,2026-05-06 14:00:00,2026-05-16 14:00:00,Completed,7,3713.52
+BP0220,Customer Order,3,Medium,Manual Form,2026-10-16 10:00:00,2026-10-20 10:00:00,Completed,5,3203.62
+BP0221,Return Request,2,Medium,Portal,2026-07-07 17:00:00,2026-07-22 17:00:00,Completed,5,37655.12
+BP0222,Return Request,3,High,Manual Form,2026-07-19 13:00:00,,In Progress,3,16268.05
+BP0223,Stock Replenishment,4,Critical,ERP,2026-04-07 11:00:00,2026-04-14 11:00:00,Completed,2,12469.87
+BP0224,Customer Order,6,Medium,Email,2026-02-12 12:00:00,,In Progress,5,295.51
+BP0225,Customer Order,2,High,Portal,2026-06-05 10:00:00,2026-06-06 10:00:00,Completed,3,3152.02
+BP0226,Return Request,6,Medium,ERP,2026-07-04 13:00:00,,In Progress,5,13479.4
+BP0227,Purchase Request,1,Medium,Portal,2026-04-11 14:00:00,,In Progress,5,7919.82
+BP0228,Supplier Invoice,4,Medium,ERP,2026-07-18 13:00:00,2026-08-07 13:00:00,Completed,5,11171.01
+BP0229,Customer Order,4,Medium,Portal,2026-04-04 12:00:00,2026-04-06 12:00:00,Completed,5,8920.83
+BP0230,Supplier Invoice,1,Low,Portal,2026-01-09 15:00:00,2026-02-03 15:00:00,Completed,7,25926.63
+BP0231,Return Request,1,High,Portal,2026-08-07 16:00:00,,Cancelled,3,4470.87
+BP0232,Return Request,3,High,Portal,2026-06-09 11:00:00,2026-06-17 11:00:00,Completed,3,18339.8
+BP0233,Stock Replenishment,6,Medium,Manual Form,2026-05-30 17:00:00,2026-06-29 17:00:00,Completed,5,4074.34
+BP0234,Purchase Request,4,Medium,ERP,2026-06-10 17:00:00,2026-07-03 17:00:00,Completed,5,5048.43
+BP0235,Stock Replenishment,6,High,Email,2026-07-31 17:00:00,2026-08-10 17:00:00,Completed,3,9434.39
+BP0236,Purchase Request,5,Medium,Portal,2026-02-15 13:00:00,2026-03-05 13:00:00,Completed,5,15669.69
+BP0237,Stock Replenishment,3,Medium,Email,2026-09-19 15:00:00,,In Progress,5,15882.96
+BP0238,Return Request,5,Medium,Email,2026-08-29 09:00:00,2026-08-30 09:00:00,Completed,5,22905.29
+BP0239,Return Request,1,Medium,Manual Form,2026-09-22 17:00:00,2026-10-09 17:00:00,Completed,5,26293.71
+BP0240,Supplier Invoice,1,Low,ERP,2026-01-01 13:00:00,2026-01-07 13:00:00,Completed,7,32818.12
+BP0241,Customer Order,5,Medium,Portal,2026-07-26 14:00:00,,In Progress,5,908.09
+BP0242,Stock Replenishment,5,Medium,Email,2026-03-09 17:00:00,2026-03-19 17:00:00,Completed,5,13518.92
+BP0243,Return Request,2,High,Email,2026-07-03 10:00:00,2026-07-16 10:00:00,Completed,3,8719.88
+BP0244,Supplier Invoice,3,Medium,Manual Form,2026-08-13 14:00:00,2026-09-05 14:00:00,Completed,5,17595.88
+BP0245,Stock Replenishment,4,High,Email,2026-05-27 16:00:00,2026-05-30 16:00:00,Completed,3,17486.26
+BP0246,Stock Replenishment,5,Critical,ERP,2026-04-17 14:00:00,2026-04-20 14:00:00,Completed,2,6323.65
+BP0247,Supplier Invoice,4,High,Portal,2026-05-21 08:00:00,2026-05-26 08:00:00,Completed,3,21066.89
+BP0248,Supplier Invoice,3,High,Manual Form,2026-01-26 09:00:00,2026-01-31 09:00:00,Completed,3,8873.47
+BP0249,Stock Replenishment,3,Medium,Email,2026-01-11 15:00:00,,Cancelled,5,12447.5
+BP0250,Stock Replenishment,3,Medium,ERP,2026-08-12 10:00:00,2026-08-13 10:00:00,Completed,5,3099.01
+BP0251,Customer Order,4,Medium,Manual Form,2026-03-03 09:00:00,,Cancelled,5,21918.97
+BP0252,Supplier Invoice,5,Low,Manual Form,2026-08-26 08:00:00,2026-08-30 08:00:00,Completed,7,9638.29
+BP0253,Supplier Invoice,3,Medium,Email,2026-05-27 17:00:00,2026-06-01 17:00:00,Completed,5,3911.87
+BP0254,Purchase Request,2,Critical,Manual Form,2026-07-08 16:00:00,2026-07-16 16:00:00,Completed,2,3552.65
+BP0255,Supplier Invoice,2,High,Portal,2026-04-10 15:00:00,,In Progress,3,52997.95
+BP0256,Stock Replenishment,5,Low,Email,2026-04-08 16:00:00,2026-04-20 16:00:00,Completed,7,2708.67
+BP0257,Stock Replenishment,5,Medium,ERP,2026-07-15 11:00:00,2026-07-28 11:00:00,Completed,5,5051.81
+BP0258,Customer Order,1,Medium,ERP,2026-06-02 09:00:00,2026-06-24 09:00:00,Completed,5,5834.0
+BP0259,Stock Replenishment,1,High,Email,2026-08-04 13:00:00,,In Progress,3,19332.41
+BP0260,Customer Order,4,Medium,Manual Form,2026-06-04 15:00:00,,Cancelled,5,2657.43
+BP0261,Stock Replenishment,1,Medium,Portal,2026-03-15 13:00:00,2026-03-23 13:00:00,Completed,5,10973.45
+BP0262,Stock Replenishment,5,High,Manual Form,2026-05-16 10:00:00,2026-06-09 10:00:00,Completed,3,12080.36
+BP0263,Purchase Request,2,High,Portal,2026-04-04 13:00:00,2026-04-15 13:00:00,Completed,3,9675.47
+BP0264,Supplier Invoice,1,High,Email,2026-08-26 16:00:00,,In Progress,3,92973.4
+BP0265,Supplier Invoice,6,Medium,Portal,2026-01-09 17:00:00,2026-01-17 17:00:00,Completed,5,23330.63
+BP0266,Stock Replenishment,2,Medium,Portal,2026-03-12 12:00:00,2026-04-06 12:00:00,Completed,5,8205.59
+BP0267,Customer Order,2,Low,ERP,2026-05-06 11:00:00,2026-05-18 11:00:00,Completed,7,9838.43
+BP0268,Supplier Invoice,1,High,Portal,2026-04-29 11:00:00,2026-05-10 11:00:00,Completed,3,9311.85
+BP0269,Supplier Invoice,1,Medium,Email,2026-09-30 16:00:00,2026-10-03 16:00:00,Completed,5,39127.85
+BP0270,Supplier Invoice,1,Medium,ERP,2026-07-16 08:00:00,,In Progress,5,30795.53
+BP0271,Return Request,1,High,Email,2026-03-30 12:00:00,2026-04-03 12:00:00,Completed,3,11602.97
+BP0272,Stock Replenishment,2,Medium,ERP,2026-06-24 14:00:00,2026-07-03 14:00:00,Completed,5,7081.86
+BP0273,Return Request,1,Medium,ERP,2026-01-24 08:00:00,,Cancelled,5,2937.48
+BP0274,Stock Replenishment,4,High,Portal,2026-04-24 13:00:00,2026-04-26 13:00:00,Completed,3,9889.11
+BP0275,Return Request,5,Medium,ERP,2026-10-15 15:00:00,2026-10-16 15:00:00,Completed,5,24282.93
+BP0276,Purchase Request,3,Medium,Portal,2026-03-26 14:00:00,2026-04-01 14:00:00,Completed,5,5225.64
+BP0277,Purchase Request,2,Medium,ERP,2026-01-14 15:00:00,2026-01-21 15:00:00,Completed,5,9526.74
+BP0278,Purchase Request,3,Critical,ERP,2026-04-20 10:00:00,2026-04-22 10:00:00,Completed,2,13154.97
+BP0279,Purchase Request,5,Low,Email,2026-01-02 17:00:00,2026-01-14 17:00:00,Completed,7,4427.36
+BP0280,Stock Replenishment,5,High,Manual Form,2026-02-05 08:00:00,2026-02-10 08:00:00,Completed,3,29926.75
+BP0281,Supplier Invoice,1,Medium,ERP,2026-10-21 17:00:00,2026-11-10 17:00:00,Completed,5,7075.07
+BP0282,Stock Replenishment,2,Low,ERP,2026-05-09 08:00:00,2026-05-11 08:00:00,Completed,7,7312.42
+BP0283,Customer Order,2,High,ERP,2026-06-08 11:00:00,2026-06-25 11:00:00,Completed,3,5069.3
+BP0284,Purchase Request,2,Medium,ERP,2026-03-21 10:00:00,2026-03-23 10:00:00,Completed,5,9661.0
+BP0285,Customer Order,4,Critical,ERP,2026-03-29 16:00:00,2026-04-15 16:00:00,Completed,2,17415.29
+BP0286,Return Request,3,High,ERP,2026-09-13 09:00:00,2026-09-20 09:00:00,Completed,3,7856.59
+BP0287,Return Request,1,Medium,ERP,2026-05-08 15:00:00,2026-05-18 15:00:00,Completed,5,6488.28
+BP0288,Stock Replenishment,3,Medium,Email,2026-03-20 11:00:00,2026-03-26 11:00:00,Completed,5,5829.79
+BP0289,Supplier Invoice,3,Critical,ERP,2026-09-20 14:00:00,2026-09-25 14:00:00,Completed,2,8566.72
+BP0290,Customer Order,1,Low,Portal,2026-04-06 15:00:00,2026-04-19 15:00:00,Completed,7,2334.14
+BP0291,Customer Order,5,Critical,Manual Form,2026-05-15 16:00:00,,In Progress,2,19820.15
+BP0292,Purchase Request,1,Low,Manual Form,2026-09-27 10:00:00,2026-09-29 10:00:00,Completed,7,13410.51
+BP0293,Return Request,6,Low,Portal,2026-07-26 14:00:00,2026-08-06 14:00:00,Completed,7,9459.67
+BP0294,Supplier Invoice,1,Critical,ERP,2026-04-15 11:00:00,2026-04-17 11:00:00,Completed,2,11023.56
+BP0295,Return Request,5,Medium,ERP,2026-06-11 15:00:00,2026-06-18 15:00:00,Completed,5,6696.03
+BP0296,Return Request,6,Medium,Email,2026-01-14 16:00:00,2026-01-18 16:00:00,Completed,5,8514.16
+BP0297,Customer Order,6,Medium,Email,2026-08-25 15:00:00,2026-08-30 15:00:00,Completed,5,7098.27
+BP0298,Customer Order,5,Medium,Manual Form,2026-03-08 13:00:00,2026-03-16 13:00:00,Completed,5,4676.38
+BP0299,Return Request,5,Low,Email,2026-05-19 09:00:00,2026-05-24 09:00:00,Completed,7,4034.86
+BP0300,Purchase Request,4,Critical,Portal,2026-03-09 11:00:00,2026-03-21 11:00:00,Completed,2,15429.8
+BP0301,Stock Replenishment,5,Critical,ERP,2026-06-22 17:00:00,2026-06-26 17:00:00,Completed,2,7207.14
+BP0302,Supplier Invoice,1,Low,Portal,2026-02-18 09:00:00,2026-02-23 09:00:00,Completed,7,36437.67
+BP0303,Stock Replenishment,3,Medium,Manual Form,2026-01-15 16:00:00,2026-01-21 16:00:00,Completed,5,28820.4
+BP0304,Return Request,3,Critical,Manual Form,2026-07-04 13:00:00,2026-07-05 13:00:00,Completed,2,4326.83
+BP0305,Supplier Invoice,5,Critical,Email,2026-01-08 10:00:00,,In Progress,2,5537.56
+BP0306,Purchase Request,3,Critical,Manual Form,2026-06-10 17:00:00,2026-06-12 17:00:00,Completed,2,10014.22
+BP0307,Return Request,3,High,Portal,2026-09-29 08:00:00,2026-10-09 08:00:00,Completed,3,20721.42
+BP0308,Stock Replenishment,4,High,Portal,2026-05-09 15:00:00,2026-05-11 15:00:00,Completed,3,8662.18
+BP0309,Stock Replenishment,2,Low,ERP,2026-08-05 17:00:00,2026-09-11 17:00:00,Completed,7,9490.47
+BP0310,Customer Order,1,High,Portal,2026-08-17 17:00:00,2026-08-23 17:00:00,Completed,3,26357.74
+BP0311,Return Request,3,High,ERP,2026-05-30 14:00:00,2026-06-02 14:00:00,Completed,3,11901.17
+BP0312,Return Request,3,Medium,Portal,2026-01-14 10:00:00,2026-01-20 10:00:00,Completed,5,34265.48
+BP0313,Supplier Invoice,2,High,ERP,2026-04-30 08:00:00,2026-05-09 08:00:00,Completed,3,16918.74
+BP0314,Customer Order,3,Medium,ERP,2026-07-23 10:00:00,2026-07-30 10:00:00,Completed,5,9742.68
+BP0315,Supplier Invoice,3,Medium,Portal,2026-09-14 09:00:00,2026-09-28 09:00:00,Completed,5,43401.43
+BP0316,Supplier Invoice,2,Medium,Portal,2026-07-06 13:00:00,,Cancelled,5,16810.7
+BP0317,Purchase Request,3,High,ERP,2026-02-25 13:00:00,2026-03-09 13:00:00,Completed,3,20762.14
+BP0318,Customer Order,5,Low,Manual Form,2026-01-06 16:00:00,2026-01-12 16:00:00,Completed,7,8994.84
+BP0319,Return Request,2,Medium,Email,2026-07-16 09:00:00,2026-07-22 09:00:00,Completed,5,22587.01
+BP0320,Customer Order,6,Medium,Email,2026-02-25 10:00:00,2026-03-07 10:00:00,Completed,5,1925.34
+BP0321,Supplier Invoice,6,Low,Portal,2026-03-18 11:00:00,2026-03-30 11:00:00,Completed,7,6422.95
+BP0322,Supplier Invoice,3,Critical,ERP,2026-10-15 11:00:00,,In Progress,2,2864.43
+BP0323,Customer Order,2,High,ERP,2026-01-07 15:00:00,,In Progress,3,1096.5
+BP0324,Customer Order,3,Medium,Email,2026-05-17 08:00:00,2026-05-18 08:00:00,Completed,5,20629.09
+BP0325,Return Request,5,Medium,Portal,2026-07-08 15:00:00,2026-07-23 15:00:00,Completed,5,6309.26
+BP0326,Stock Replenishment,4,Critical,Portal,2026-03-14 14:00:00,2026-03-17 14:00:00,Completed,2,16272.64
+BP0327,Return Request,5,High,Manual Form,2026-03-19 09:00:00,2026-03-22 09:00:00,Completed,3,15784.35
+BP0328,Return Request,3,High,Email,2026-09-23 09:00:00,2026-09-26 09:00:00,Completed,3,5525.39
+BP0329,Stock Replenishment,4,Medium,Portal,2026-03-18 09:00:00,2026-03-20 09:00:00,Completed,5,17000.2
+BP0330,Customer Order,2,Medium,ERP,2026-02-28 08:00:00,2026-03-12 08:00:00,Completed,5,13179.29
+BP0331,Customer Order,5,Critical,Portal,2026-09-11 17:00:00,2026-09-16 17:00:00,Completed,2,26177.71
+BP0332,Stock Replenishment,2,Critical,ERP,2026-07-11 15:00:00,2026-07-22 15:00:00,Completed,2,34467.83
+BP0333,Purchase Request,5,Medium,Email,2026-05-04 09:00:00,,In Progress,5,11651.61
+BP0334,Purchase Request,5,Critical,ERP,2026-10-15 10:00:00,2026-10-23 10:00:00,Completed,2,20045.46
+BP0335,Supplier Invoice,1,High,Portal,2026-10-09 13:00:00,2026-10-16 13:00:00,Completed,3,17445.19
+BP0336,Supplier Invoice,4,Medium,Manual Form,2026-07-26 16:00:00,2026-08-02 16:00:00,Completed,5,26842.28
+BP0337,Customer Order,1,Low,Manual Form,2026-02-20 11:00:00,,In Progress,7,4067.51
+BP0338,Stock Replenishment,5,Low,Email,2026-07-30 13:00:00,,In Progress,7,16998.79
+BP0339,Customer Order,1,High,ERP,2026-08-10 09:00:00,2026-08-15 09:00:00,Completed,3,2453.72
+BP0340,Customer Order,6,Medium,ERP,2026-03-22 09:00:00,2026-03-31 09:00:00,Completed,5,3749.14
+BP0341,Stock Replenishment,1,Low,Manual Form,2026-09-05 10:00:00,2026-09-14 10:00:00,Completed,7,9901.33
+BP0342,Customer Order,6,High,Email,2026-06-15 13:00:00,2026-06-16 13:00:00,Completed,3,14211.18
+BP0343,Return Request,5,Medium,Manual Form,2026-01-07 14:00:00,2026-01-09 14:00:00,Completed,5,5793.17
+BP0344,Stock Replenishment,4,Medium,Email,2026-08-26 08:00:00,2026-09-11 08:00:00,Completed,5,24458.92
+BP0345,Supplier Invoice,5,Medium,Email,2026-01-02 16:00:00,2026-01-22 16:00:00,Completed,5,16079.08
+BP0346,Return Request,5,Low,Manual Form,2026-10-06 17:00:00,2026-10-21 17:00:00,Completed,7,15105.93
+BP0347,Customer Order,6,Low,ERP,2026-10-12 09:00:00,2026-11-02 09:00:00,Completed,7,32943.89
+BP0348,Return Request,2,Medium,Manual Form,2026-09-27 16:00:00,,In Progress,5,6496.68
+BP0349,Supplier Invoice,4,Low,Portal,2026-04-26 16:00:00,2026-05-18 16:00:00,Completed,7,5472.99
+BP0350,Return Request,1,High,Email,2026-06-21 16:00:00,2026-06-23 16:00:00,Completed,3,20934.28
+BP0351,Purchase Request,4,Critical,Email,2026-03-07 08:00:00,2026-03-09 08:00:00,Completed,2,4493.59
+BP0352,Purchase Request,2,Medium,Manual Form,2026-02-26 08:00:00,2026-03-12 08:00:00,Completed,5,17938.88
+BP0353,Purchase Request,4,High,Portal,2026-08-22 16:00:00,2026-09-12 16:00:00,Completed,3,11644.16
+BP0354,Customer Order,4,Medium,Email,2026-02-14 13:00:00,2026-03-04 13:00:00,Completed,5,21757.49
+BP0355,Return Request,3,Medium,Manual Form,2026-09-09 15:00:00,,In Progress,5,6430.59
+BP0356,Customer Order,3,High,Portal,2026-07-20 09:00:00,2026-08-09 09:00:00,Completed,3,19627.05
+BP0357,Purchase Request,5,Low,Manual Form,2026-03-22 17:00:00,2026-04-03 17:00:00,Completed,7,5581.54
+BP0358,Purchase Request,5,High,ERP,2026-03-12 16:00:00,2026-03-20 16:00:00,Completed,3,1644.24
+BP0359,Customer Order,3,High,Email,2026-04-26 17:00:00,,In Progress,3,6616.49
+BP0360,Purchase Request,4,Low,Email,2026-04-17 09:00:00,2026-05-13 09:00:00,Completed,7,20015.17
+BP0361,Supplier Invoice,6,Low,ERP,2026-05-22 16:00:00,2026-06-02 16:00:00,Completed,7,1230.74
+BP0362,Return Request,1,Low,Manual Form,2026-02-13 12:00:00,2026-02-27 12:00:00,Completed,7,11813.33
+BP0363,Stock Replenishment,1,Low,Email,2026-04-06 08:00:00,2026-04-14 08:00:00,Completed,7,16532.07
+BP0364,Supplier Invoice,1,Medium,Manual Form,2026-07-24 12:00:00,,Cancelled,5,10350.7
+BP0365,Stock Replenishment,4,High,ERP,2026-09-20 15:00:00,2026-09-24 15:00:00,Completed,3,6340.2
+BP0366,Supplier Invoice,3,Medium,Manual Form,2026-03-15 10:00:00,2026-03-19 10:00:00,Completed,5,10344.31
+BP0367,Return Request,5,Medium,Manual Form,2026-06-09 11:00:00,2026-06-11 11:00:00,Completed,5,16226.1
+BP0368,Stock Replenishment,4,High,ERP,2026-07-25 08:00:00,2026-08-11 08:00:00,Completed,3,8016.83
+BP0369,Stock Replenishment,2,Critical,Manual Form,2026-04-09 13:00:00,2026-04-10 13:00:00,Completed,2,9008.51
+BP0370,Supplier Invoice,6,Medium,ERP,2026-03-03 17:00:00,,In Progress,5,14333.56
+BP0371,Supplier Invoice,5,High,Portal,2026-05-10 14:00:00,2026-05-13 14:00:00,Completed,3,31888.92
+BP0372,Purchase Request,2,Low,Email,2026-06-12 17:00:00,2026-07-21 17:00:00,Completed,7,8707.47
+BP0373,Supplier Invoice,3,Medium,Portal,2026-04-04 16:00:00,2026-04-11 16:00:00,Completed,5,2917.97
+BP0374,Return Request,2,Medium,Email,2026-04-29 10:00:00,2026-05-07 10:00:00,Completed,5,16162.94
+BP0375,Customer Order,1,Medium,Portal,2026-04-16 09:00:00,2026-05-03 09:00:00,Completed,5,1665.12
+BP0376,Supplier Invoice,1,Low,Portal,2026-01-08 12:00:00,2026-01-10 12:00:00,Completed,7,7568.11
+BP0377,Stock Replenishment,6,Medium,ERP,2026-06-06 15:00:00,2026-06-14 15:00:00,Completed,5,5859.47
+BP0378,Customer Order,3,High,ERP,2026-04-25 08:00:00,2026-05-04 08:00:00,Completed,3,7160.01
+BP0379,Purchase Request,3,Medium,Email,2026-10-16 11:00:00,2026-11-05 11:00:00,Completed,5,40566.13
+BP0380,Stock Replenishment,5,Critical,ERP,2026-01-31 14:00:00,,In Progress,2,5813.36
+BP0381,Purchase Request,4,High,Email,2026-01-26 08:00:00,2026-02-01 08:00:00,Completed,3,7220.3
+BP0382,Stock Replenishment,6,Low,Manual Form,2026-08-21 09:00:00,2026-09-01 09:00:00,Completed,7,19246.37
+BP0383,Supplier Invoice,5,Medium,Manual Form,2026-04-02 16:00:00,2026-04-05 16:00:00,Completed,5,9111.66
+BP0384,Return Request,3,High,Email,2026-05-03 16:00:00,,In Progress,3,37926.28
+BP0385,Customer Order,3,Medium,Manual Form,2026-06-15 09:00:00,,In Progress,5,5331.37
+BP0386,Supplier Invoice,6,Medium,Portal,2026-03-02 17:00:00,2026-03-08 17:00:00,Completed,5,25890.25
+BP0387,Customer Order,5,High,ERP,2026-03-31 11:00:00,2026-04-07 11:00:00,Completed,3,1688.57
+BP0388,Stock Replenishment,6,Critical,Email,2026-04-26 16:00:00,2026-04-28 16:00:00,Completed,2,27940.79
+BP0389,Stock Replenishment,1,Critical,Manual Form,2026-04-20 15:00:00,2026-04-23 15:00:00,Completed,2,64973.32
+BP0390,Customer Order,5,Medium,Manual Form,2026-06-24 14:00:00,2026-06-27 14:00:00,Completed,5,5716.56
+BP0391,Stock Replenishment,4,Medium,ERP,2026-09-23 11:00:00,2026-10-04 11:00:00,Completed,5,8922.89
+BP0392,Stock Replenishment,1,Medium,Email,2026-07-29 13:00:00,2026-08-09 13:00:00,Completed,5,4898.69
+BP0393,Return Request,4,Medium,ERP,2026-03-20 15:00:00,2026-04-04 15:00:00,Completed,5,6279.36
+BP0394,Purchase Request,5,High,Email,2026-06-08 17:00:00,,In Progress,3,8609.61
+BP0395,Stock Replenishment,1,Low,Manual Form,2026-08-06 15:00:00,2026-08-08 15:00:00,Completed,7,2821.98
+BP0396,Purchase Request,3,High,Email,2026-09-12 11:00:00,2026-09-14 11:00:00,Completed,3,4841.34
+BP0397,Customer Order,5,Medium,Portal,2026-06-12 13:00:00,2026-06-18 13:00:00,Completed,5,12208.51
+BP0398,Stock Replenishment,2,Medium,ERP,2026-06-14 16:00:00,2026-06-20 16:00:00,Completed,5,7254.04
+BP0399,Stock Replenishment,3,Low,Portal,2026-01-19 15:00:00,2026-02-12 15:00:00,Completed,7,5409.54
+BP0400,Return Request,3,High,Portal,2026-07-05 09:00:00,2026-07-09 09:00:00,Completed,3,11922.4
+BP0401,Purchase Request,2,Medium,Portal,2026-08-05 12:00:00,2026-08-26 12:00:00,Completed,5,7096.93
+BP0402,Customer Order,6,Low,Email,2026-01-11 13:00:00,2026-01-12 13:00:00,Completed,7,21262.05
+BP0403,Supplier Invoice,5,Medium,ERP,2026-04-08 15:00:00,2026-04-23 15:00:00,Completed,5,14874.62
+BP0404,Supplier Invoice,1,Medium,Portal,2026-01-23 16:00:00,2026-02-09 16:00:00,Completed,5,16250.57
+BP0405,Supplier Invoice,6,Low,Portal,2026-05-31 12:00:00,2026-06-03 12:00:00,Completed,7,7418.79
+BP0406,Stock Replenishment,5,Medium,Email,2026-07-13 11:00:00,2026-08-11 11:00:00,Completed,5,19512.17
+BP0407,Stock Replenishment,2,High,Manual Form,2026-04-09 17:00:00,2026-04-24 17:00:00,Completed,3,9864.04
+BP0408,Purchase Request,5,Critical,Manual Form,2026-01-29 15:00:00,2026-01-31 15:00:00,Completed,2,39146.88
+BP0409,Stock Replenishment,1,High,ERP,2026-05-26 14:00:00,2026-05-27 14:00:00,Completed,3,3602.55
+BP0410,Supplier Invoice,6,Medium,ERP,2026-09-18 15:00:00,2026-09-20 15:00:00,Completed,5,20360.75
+BP0411,Customer Order,4,Medium,ERP,2026-04-26 09:00:00,2026-05-09 09:00:00,Completed,5,2662.58
+BP0412,Stock Replenishment,4,High,Manual Form,2026-09-21 13:00:00,2026-09-29 13:00:00,Completed,3,2202.55
+BP0413,Supplier Invoice,1,Low,Manual Form,2026-01-01 11:00:00,2026-01-07 11:00:00,Completed,7,10626.88
+BP0414,Stock Replenishment,6,Low,Portal,2026-03-09 08:00:00,2026-03-17 08:00:00,Completed,7,14736.2
+BP0415,Stock Replenishment,1,Medium,Portal,2026-02-21 17:00:00,2026-02-22 17:00:00,Completed,5,4827.46
+BP0416,Supplier Invoice,2,Low,ERP,2026-02-05 17:00:00,,In Progress,7,33589.27
+BP0417,Return Request,1,Low,ERP,2026-01-27 08:00:00,2026-02-08 08:00:00,Completed,7,12208.78
+BP0418,Purchase Request,5,Medium,Manual Form,2026-06-18 13:00:00,,In Progress,5,14354.56
+BP0419,Purchase Request,2,Low,ERP,2026-10-12 14:00:00,,In Progress,7,16696.11
+BP0420,Return Request,6,Medium,Email,2026-01-03 16:00:00,2026-01-05 16:00:00,Completed,5,4556.34
+BP0421,Return Request,4,Medium,ERP,2026-07-06 16:00:00,2026-07-27 16:00:00,Completed,5,19212.62
+BP0422,Purchase Request,1,Critical,Portal,2026-08-26 15:00:00,2026-09-01 15:00:00,Completed,2,8140.53
+BP0423,Supplier Invoice,1,Medium,Portal,2026-03-11 10:00:00,2026-03-20 10:00:00,Completed,5,2709.34
+BP0424,Purchase Request,1,High,Portal,2026-04-02 13:00:00,2026-04-03 13:00:00,Completed,3,13028.33
+BP0425,Supplier Invoice,4,Medium,Portal,2026-05-27 13:00:00,2026-06-29 13:00:00,Completed,5,11026.89
+BP0426,Purchase Request,5,Medium,Email,2026-09-11 14:00:00,2026-09-26 14:00:00,Completed,5,6300.66
+BP0427,Customer Order,2,Medium,Portal,2026-07-19 11:00:00,2026-07-23 11:00:00,Completed,5,4934.98
+BP0428,Purchase Request,5,High,Portal,2026-03-15 16:00:00,2026-03-17 16:00:00,Completed,3,12070.21
+BP0429,Supplier Invoice,1,Medium,ERP,2026-06-20 13:00:00,,In Progress,5,20244.87
+BP0430,Purchase Request,5,Low,ERP,2026-07-18 09:00:00,2026-07-25 09:00:00,Completed,7,12909.88
+BP0431,Supplier Invoice,6,Medium,Portal,2026-10-26 10:00:00,2026-11-05 10:00:00,Completed,5,9473.36
+BP0432,Stock Replenishment,5,High,ERP,2026-04-08 15:00:00,2026-04-09 15:00:00,Completed,3,13230.07
+BP0433,Purchase Request,5,Low,ERP,2026-04-26 11:00:00,2026-05-07 11:00:00,Completed,7,12213.86
+BP0434,Return Request,5,Medium,Manual Form,2026-09-01 17:00:00,2026-09-24 17:00:00,Completed,5,13421.61
+BP0435,Supplier Invoice,1,Low,Email,2026-08-08 12:00:00,,Cancelled,7,7102.12
+BP0436,Customer Order,2,Medium,Portal,2026-08-21 12:00:00,2026-08-28 12:00:00,Completed,5,8161.41
+BP0437,Purchase Request,1,High,Portal,2026-08-03 09:00:00,2026-08-07 09:00:00,Completed,3,25081.08
+BP0438,Supplier Invoice,3,Medium,Manual Form,2026-08-20 12:00:00,2026-09-03 12:00:00,Completed,5,3221.52
+BP0439,Customer Order,5,Low,Portal,2026-05-22 10:00:00,,In Progress,7,7091.92
+BP0440,Return Request,4,Low,Portal,2026-03-13 11:00:00,2026-05-04 11:00:00,Completed,7,2664.34
+BP0441,Return Request,5,High,ERP,2026-06-26 17:00:00,2026-07-01 17:00:00,Completed,3,4222.01
+BP0442,Purchase Request,1,Critical,Email,2026-03-07 15:00:00,2026-03-08 15:00:00,Completed,2,5951.9
+BP0443,Purchase Request,5,Low,ERP,2026-08-14 12:00:00,2026-08-15 12:00:00,Completed,7,5969.45
+BP0444,Supplier Invoice,2,Medium,Manual Form,2026-10-22 13:00:00,2026-10-29 13:00:00,Completed,5,79434.99
+BP0445,Supplier Invoice,2,Medium,ERP,2026-05-20 16:00:00,,In Progress,5,8532.32
+BP0446,Customer Order,5,Low,Manual Form,2026-10-18 14:00:00,2026-10-20 14:00:00,Completed,7,12562.0
+BP0447,Purchase Request,6,High,ERP,2026-04-11 09:00:00,2026-04-21 09:00:00,Completed,3,1809.26
+BP0448,Stock Replenishment,4,Medium,Manual Form,2026-02-14 08:00:00,2026-02-28 08:00:00,Completed,5,4723.06
+BP0449,Purchase Request,1,Medium,ERP,2026-08-07 15:00:00,2026-08-09 15:00:00,Completed,5,5556.97
+BP0450,Return Request,4,Medium,Portal,2026-08-21 16:00:00,2026-09-16 16:00:00,Completed,5,5242.1
+BP0451,Customer Order,1,Low,Portal,2026-07-09 16:00:00,2026-07-17 16:00:00,Completed,7,3062.95
+BP0452,Return Request,6,Medium,ERP,2026-08-11 16:00:00,,Cancelled,5,5020.8
+BP0453,Supplier Invoice,5,Medium,ERP,2026-09-12 14:00:00,2026-10-05 14:00:00,Completed,5,6797.75
+BP0454,Supplier Invoice,2,Critical,Portal,2026-10-09 14:00:00,2026-10-12 14:00:00,Completed,2,9681.17
+BP0455,Stock Replenishment,1,Medium,ERP,2026-05-01 12:00:00,2026-05-12 12:00:00,Completed,5,4572.43
+BP0456,Customer Order,2,Medium,Email,2026-06-09 09:00:00,2026-06-11 09:00:00,Completed,5,8263.48
+BP0457,Customer Order,6,High,ERP,2026-02-10 13:00:00,2026-02-17 13:00:00,Completed,3,20660.75
+BP0458,Stock Replenishment,3,Medium,Manual Form,2026-10-01 14:00:00,2026-10-07 14:00:00,Completed,5,2506.95
+BP0459,Customer Order,5,Medium,Manual Form,2026-04-20 10:00:00,2026-04-24 10:00:00,Completed,5,6340.31
+BP0460,Stock Replenishment,4,High,ERP,2026-02-03 11:00:00,2026-02-22 11:00:00,Completed,3,4143.14
+BP0461,Customer Order,4,Medium,ERP,2026-05-16 08:00:00,2026-05-27 08:00:00,Completed,5,17279.27
+BP0462,Purchase Request,1,High,Email,2026-01-26 17:00:00,,Cancelled,3,7423.58
+BP0463,Stock Replenishment,6,Low,Manual Form,2026-05-06 14:00:00,2026-05-08 14:00:00,Completed,7,7296.02
+BP0464,Customer Order,2,Low,Manual Form,2026-03-21 09:00:00,,In Progress,7,23773.6
+BP0465,Supplier Invoice,4,Medium,ERP,2026-03-08 08:00:00,2026-03-27 08:00:00,Completed,5,10587.45
+BP0466,Return Request,5,Low,ERP,2026-05-08 09:00:00,2026-05-19 09:00:00,Completed,7,10499.02
+BP0467,Customer Order,4,Critical,Email,2026-01-19 13:00:00,2026-02-03 13:00:00,Completed,2,25879.74
+BP0468,Return Request,6,Medium,ERP,2026-09-14 12:00:00,2026-09-21 12:00:00,Completed,5,16548.65
+BP0469,Return Request,1,Medium,ERP,2026-09-21 08:00:00,2026-10-01 08:00:00,Completed,5,6830.49
+BP0470,Purchase Request,3,Low,Manual Form,2026-03-11 12:00:00,2026-04-05 12:00:00,Completed,7,10109.73
+BP0471,Stock Replenishment,3,Medium,ERP,2026-02-19 17:00:00,,In Progress,5,3666.19
+BP0472,Stock Replenishment,3,Low,Email,2026-06-18 16:00:00,2026-07-15 16:00:00,Completed,7,18226.78
+BP0473,Customer Order,1,Medium,Email,2026-02-24 10:00:00,2026-02-26 10:00:00,Completed,5,5894.4
+BP0474,Stock Replenishment,1,Low,Portal,2026-02-26 16:00:00,2026-03-06 16:00:00,Completed,7,20012.82
+BP0475,Supplier Invoice,2,Medium,Manual Form,2026-02-27 11:00:00,2026-03-04 11:00:00,Completed,5,5019.96
+BP0476,Return Request,2,High,Email,2026-06-20 11:00:00,2026-06-28 11:00:00,Completed,3,4784.1
+BP0477,Purchase Request,3,Medium,Manual Form,2026-05-10 10:00:00,2026-05-18 10:00:00,Completed,5,8327.31
+BP0478,Customer Order,4,Low,Portal,2026-01-31 12:00:00,2026-02-12 12:00:00,Completed,7,7020.75
+BP0479,Purchase Request,4,Medium,Portal,2026-04-25 09:00:00,2026-04-30 09:00:00,Completed,5,26354.79
+BP0480,Supplier Invoice,3,Critical,Manual Form,2026-10-05 13:00:00,2026-10-06 13:00:00,Completed,2,7251.9
+BP0481,Stock Replenishment,3,Low,Manual Form,2026-03-04 08:00:00,2026-03-06 08:00:00,Completed,7,18560.44
+BP0482,Supplier Invoice,2,Medium,Manual Form,2026-02-04 12:00:00,2026-02-16 12:00:00,Completed,5,3292.0
+BP0483,Purchase Request,4,High,Email,2026-10-19 13:00:00,2026-10-20 13:00:00,Completed,3,40763.34
+BP0484,Return Request,2,Medium,ERP,2026-01-31 08:00:00,2026-02-05 08:00:00,Completed,5,10720.42
+BP0485,Customer Order,1,Medium,Portal,2026-07-16 12:00:00,2026-07-26 12:00:00,Completed,5,3736.93
+BP0486,Purchase Request,3,Medium,Portal,2026-08-13 13:00:00,2026-08-15 13:00:00,Completed,5,5199.46
+BP0487,Supplier Invoice,3,Medium,ERP,2026-02-19 14:00:00,2026-02-25 14:00:00,Completed,5,2626.9
+BP0488,Supplier Invoice,2,Medium,Portal,2026-01-14 15:00:00,2026-01-17 15:00:00,Completed,5,4890.78
+BP0489,Return Request,4,High,ERP,2026-09-10 16:00:00,,Cancelled,3,4961.08
+BP0490,Supplier Invoice,4,High,Email,2026-09-04 11:00:00,,In Progress,3,12796.49
+BP0491,Stock Replenishment,5,Medium,Manual Form,2026-08-07 12:00:00,2026-08-20 12:00:00,Completed,5,6614.67
+BP0492,Supplier Invoice,4,Low,Email,2026-03-09 16:00:00,,In Progress,7,17734.16
+BP0493,Supplier Invoice,4,High,ERP,2026-10-26 14:00:00,2026-11-01 14:00:00,Completed,3,23576.07
+BP0494,Supplier Invoice,2,Critical,Portal,2026-09-15 12:00:00,2026-09-26 12:00:00,Completed,2,15243.23
+BP0495,Return Request,5,Medium,Email,2026-02-24 14:00:00,2026-03-03 14:00:00,Completed,5,19585.42
+BP0496,Customer Order,4,Low,Email,2026-06-03 11:00:00,2026-06-19 11:00:00,Completed,7,14056.94
+BP0497,Customer Order,3,Medium,Email,2026-09-07 11:00:00,2026-09-11 11:00:00,Completed,5,3757.59
+BP0498,Purchase Request,4,Medium,Email,2026-01-04 09:00:00,2026-01-12 09:00:00,Completed,5,10562.82
+BP0499,Return Request,3,High,Manual Form,2026-08-11 17:00:00,2026-08-17 17:00:00,Completed,3,7452.56
+BP0500,Customer Order,3,Medium,Email,2026-06-11 11:00:00,2026-06-13 11:00:00,Completed,5,7764.63
+BP0501,Return Request,5,Critical,ERP,2026-03-09 08:00:00,2026-03-21 08:00:00,Completed,2,16899.66
+BP0502,Stock Replenishment,6,Medium,Email,2026-06-05 16:00:00,2026-06-09 16:00:00,Completed,5,1268.48
+BP0503,Return Request,6,Low,Manual Form,2026-04-07 14:00:00,2026-04-08 14:00:00,Completed,7,2696.7
+BP0504,Supplier Invoice,3,Low,ERP,2026-02-12 09:00:00,2026-02-19 09:00:00,Completed,7,15113.57
+BP0505,Supplier Invoice,3,High,ERP,2026-09-28 10:00:00,2026-10-01 10:00:00,Completed,3,9971.33
+BP0506,Customer Order,5,Medium,Email,2026-01-22 14:00:00,2026-02-08 14:00:00,Completed,5,19402.03
+BP0507,Customer Order,2,Medium,ERP,2026-02-14 14:00:00,2026-02-18 14:00:00,Completed,5,5487.2
+BP0508,Return Request,5,Medium,Email,2026-08-04 15:00:00,2026-08-19 15:00:00,Completed,5,7716.22
+BP0509,Supplier Invoice,3,Medium,Portal,2026-03-10 11:00:00,2026-03-14 11:00:00,Completed,5,63637.21
+BP0510,Return Request,1,High,Email,2026-06-18 16:00:00,,In Progress,3,12260.76
+BP0511,Return Request,1,Medium,Email,2026-01-20 12:00:00,2026-01-26 12:00:00,Completed,5,9917.06
+BP0512,Return Request,5,Medium,ERP,2026-06-07 08:00:00,2026-06-14 08:00:00,Completed,5,12953.44
+BP0513,Purchase Request,1,Medium,Manual Form,2026-09-23 14:00:00,,Cancelled,5,7724.64
+BP0514,Return Request,2,High,ERP,2026-05-15 09:00:00,2026-05-27 09:00:00,Completed,3,19698.84
+BP0515,Stock Replenishment,2,Low,Manual Form,2026-04-30 09:00:00,2026-05-18 09:00:00,Completed,7,9456.19
+BP0516,Supplier Invoice,2,Low,Email,2026-05-06 12:00:00,,In Progress,7,9463.58
+BP0517,Supplier Invoice,2,Medium,Manual Form,2026-07-01 17:00:00,2026-07-12 17:00:00,Completed,5,7369.82
+BP0518,Customer Order,5,Medium,Portal,2026-08-22 08:00:00,2026-08-27 08:00:00,Completed,5,5302.24
+BP0519,Purchase Request,1,Critical,Portal,2026-09-21 15:00:00,2026-09-23 15:00:00,Completed,2,13661.79
+BP0520,Customer Order,5,Medium,ERP,2026-10-27 08:00:00,,Cancelled,5,22841.31
+BP0521,Supplier Invoice,5,Medium,ERP,2026-09-04 09:00:00,2026-09-08 09:00:00,Completed,5,3502.58
+BP0522,Stock Replenishment,3,High,Manual Form,2026-04-14 10:00:00,2026-04-16 10:00:00,Completed,3,2109.39
+BP0523,Supplier Invoice,1,Medium,Email,2026-09-16 16:00:00,2026-09-27 16:00:00,Completed,5,15372.42
+BP0524,Supplier Invoice,4,Low,Portal,2026-07-05 15:00:00,2026-07-21 15:00:00,Completed,7,10600.04
+BP0525,Stock Replenishment,1,Medium,Portal,2026-05-01 13:00:00,2026-05-04 13:00:00,Completed,5,18913.6
+BP0526,Purchase Request,3,Medium,Email,2026-04-07 08:00:00,2026-04-17 08:00:00,Completed,5,6380.36
+BP0527,Purchase Request,6,Low,Portal,2026-04-06 11:00:00,2026-04-25 11:00:00,Completed,7,28912.96
+BP0528,Stock Replenishment,6,Low,Manual Form,2026-02-17 08:00:00,2026-02-27 08:00:00,Completed,7,5580.7
+BP0529,Customer Order,5,Critical,Portal,2026-08-10 09:00:00,2026-08-12 09:00:00,Completed,2,9595.78
+BP0530,Return Request,2,High,Portal,2026-08-05 12:00:00,2026-08-15 12:00:00,Completed,3,12062.33
+BP0531,Stock Replenishment,5,Low,Portal,2026-05-09 14:00:00,2026-05-10 14:00:00,Completed,7,15541.03
+BP0532,Purchase Request,5,Medium,Manual Form,2026-03-08 08:00:00,,In Progress,5,8402.85
+BP0533,Supplier Invoice,3,Medium,Email,2026-01-21 16:00:00,2026-02-04 16:00:00,Completed,5,5690.14
+BP0534,Customer Order,4,Medium,ERP,2026-04-30 16:00:00,,Cancelled,5,3710.59
+BP0535,Stock Replenishment,1,Medium,ERP,2026-04-13 09:00:00,2026-04-23 09:00:00,Completed,5,7403.91
+BP0536,Return Request,2,Medium,Email,2026-04-08 11:00:00,2026-04-12 11:00:00,Completed,5,6591.21
+BP0537,Stock Replenishment,3,High,ERP,2026-08-22 08:00:00,2026-08-26 08:00:00,Completed,3,9705.53
+BP0538,Stock Replenishment,2,High,ERP,2026-10-13 15:00:00,2026-10-19 15:00:00,Completed,3,8160.97
+BP0539,Purchase Request,2,Medium,Manual Form,2026-06-03 09:00:00,2026-06-09 09:00:00,Completed,5,15120.31
+BP0540,Return Request,5,Low,Email,2026-07-24 12:00:00,2026-08-06 12:00:00,Completed,7,13737.36
+BP0541,Supplier Invoice,6,High,Portal,2026-05-16 12:00:00,2026-05-20 12:00:00,Completed,3,21795.27
+BP0542,Supplier Invoice,4,Medium,ERP,2026-01-07 10:00:00,2026-01-13 10:00:00,Completed,5,20108.96
+BP0543,Supplier Invoice,5,Low,Manual Form,2026-10-19 08:00:00,2026-11-07 08:00:00,Completed,7,44089.6
+BP0544,Customer Order,6,Medium,Manual Form,2026-02-08 16:00:00,2026-02-18 16:00:00,Completed,5,17007.65
+BP0545,Stock Replenishment,1,Medium,Manual Form,2026-07-02 11:00:00,2026-07-06 11:00:00,Completed,5,27917.44
+BP0546,Supplier Invoice,3,High,Portal,2026-07-03 11:00:00,,Cancelled,3,11292.1
+BP0547,Return Request,3,Medium,ERP,2026-01-21 09:00:00,2026-02-14 09:00:00,Completed,5,44137.57
+BP0548,Return Request,1,Low,Portal,2026-01-10 11:00:00,2026-01-17 11:00:00,Completed,7,17375.48
+BP0549,Stock Replenishment,5,Medium,Portal,2026-10-11 10:00:00,2026-10-20 10:00:00,Completed,5,8407.7
+BP0550,Purchase Request,3,Low,Portal,2026-01-18 13:00:00,2026-01-29 13:00:00,Completed,7,7039.53
+BP0551,Return Request,3,Low,ERP,2026-10-26 08:00:00,2026-11-16 08:00:00,Completed,7,18021.1
+BP0552,Purchase Request,1,Medium,ERP,2026-02-02 09:00:00,2026-02-12 09:00:00,Completed,5,6437.95
+BP0553,Customer Order,2,Medium,Manual Form,2026-04-26 16:00:00,2026-05-03 16:00:00,Completed,5,5387.94
+BP0554,Stock Replenishment,6,Critical,Portal,2026-01-01 09:00:00,2026-01-09 09:00:00,Completed,2,7766.2
+BP0555,Supplier Invoice,1,Medium,Portal,2026-01-03 17:00:00,2026-01-09 17:00:00,Completed,5,13774.66
+BP0556,Customer Order,2,Medium,Manual Form,2026-07-03 14:00:00,2026-07-09 14:00:00,Completed,5,7270.25
+BP0557,Customer Order,2,High,Manual Form,2026-10-02 10:00:00,2026-10-18 10:00:00,Completed,3,5976.21
+BP0558,Supplier Invoice,3,Medium,Email,2026-01-04 08:00:00,2026-01-21 08:00:00,Completed,5,14450.8
+BP0559,Purchase Request,4,Medium,Manual Form,2026-02-12 12:00:00,2026-02-20 12:00:00,Completed,5,11812.09
+BP0560,Customer Order,3,Critical,Manual Form,2026-03-14 14:00:00,2026-03-17 14:00:00,Completed,2,11615.84
+BP0561,Return Request,1,Critical,Email,2026-03-03 16:00:00,2026-03-05 16:00:00,Completed,2,18656.13
+BP0562,Purchase Request,2,Critical,ERP,2026-06-27 12:00:00,2026-06-29 12:00:00,Completed,2,5135.1
+BP0563,Stock Replenishment,5,High,Portal,2026-09-12 10:00:00,2026-10-04 10:00:00,Completed,3,8064.6
+BP0564,Purchase Request,4,Low,Portal,2026-09-21 13:00:00,,In Progress,7,8392.06
+BP0565,Customer Order,4,Medium,Portal,2026-05-10 17:00:00,2026-05-19 17:00:00,Completed,5,60911.22
+BP0566,Purchase Request,4,High,ERP,2026-05-21 08:00:00,2026-05-22 08:00:00,Completed,3,49588.4
+BP0567,Stock Replenishment,5,Medium,ERP,2026-03-15 14:00:00,2026-03-26 14:00:00,Completed,5,4780.74
+BP0568,Customer Order,1,High,Email,2026-02-18 12:00:00,2026-02-19 12:00:00,Completed,3,1143.31
+BP0569,Supplier Invoice,3,High,Manual Form,2026-03-01 08:00:00,2026-03-03 08:00:00,Completed,3,39198.91
+BP0570,Purchase Request,3,Critical,Email,2026-06-06 17:00:00,2026-06-11 17:00:00,Completed,2,48004.44
+BP0571,Purchase Request,2,Medium,Portal,2026-07-19 10:00:00,2026-07-22 10:00:00,Completed,5,15837.54
+BP0572,Purchase Request,5,Medium,Portal,2026-09-28 16:00:00,2026-10-10 16:00:00,Completed,5,5977.19
+BP0573,Stock Replenishment,3,Low,Manual Form,2026-05-01 13:00:00,2026-05-04 13:00:00,Completed,7,7501.42
+BP0574,Purchase Request,5,Low,Portal,2026-04-10 11:00:00,,In Progress,7,18021.15
+BP0575,Stock Replenishment,5,Medium,Manual Form,2026-03-07 15:00:00,2026-03-16 15:00:00,Completed,5,6032.19
+BP0576,Customer Order,3,High,Portal,2026-07-04 17:00:00,,Cancelled,3,8678.56
+BP0577,Customer Order,6,Medium,Email,2026-08-10 12:00:00,2026-09-01 12:00:00,Completed,5,9006.91
+BP0578,Supplier Invoice,4,Critical,Email,2026-09-20 13:00:00,,Cancelled,2,2509.25
+BP0579,Supplier Invoice,5,Medium,ERP,2026-04-10 09:00:00,2026-04-27 09:00:00,Completed,5,23190.46
+BP0580,Purchase Request,3,Low,Email,2026-02-05 14:00:00,2026-02-17 14:00:00,Completed,7,11983.76
+BP0581,Customer Order,3,High,Portal,2026-05-11 11:00:00,2026-05-22 11:00:00,Completed,3,5402.86
+BP0582,Return Request,3,Low,Manual Form,2026-07-29 13:00:00,,In Progress,7,38867.08
+BP0583,Supplier Invoice,1,Critical,Email,2026-09-30 11:00:00,,In Progress,2,55945.69
+BP0584,Stock Replenishment,3,Medium,ERP,2026-06-30 16:00:00,2026-07-09 16:00:00,Completed,5,10959.53
+BP0585,Supplier Invoice,6,Low,ERP,2026-01-07 12:00:00,2026-01-11 12:00:00,Completed,7,4812.88
+BP0586,Customer Order,4,High,Portal,2026-08-10 17:00:00,2026-08-15 17:00:00,Completed,3,1644.85
+BP0587,Return Request,2,Medium,Email,2026-06-07 09:00:00,2026-06-13 09:00:00,Completed,5,9241.94
+BP0588,Customer Order,2,Medium,ERP,2026-01-04 13:00:00,,In Progress,5,9303.93
+BP0589,Supplier Invoice,2,Medium,Manual Form,2026-06-14 11:00:00,2026-06-19 11:00:00,Completed,5,5281.13
+BP0590,Customer Order,1,High,Portal,2026-08-01 08:00:00,,In Progress,3,14213.25
+BP0591,Supplier Invoice,6,High,Email,2026-02-17 10:00:00,,In Progress,3,29854.0
+BP0592,Purchase Request,3,Medium,Portal,2026-01-13 10:00:00,2026-02-05 10:00:00,Completed,5,15206.01
+BP0593,Return Request,2,Medium,ERP,2026-08-27 17:00:00,,In Progress,5,5432.78
+BP0594,Customer Order,4,Medium,Manual Form,2026-04-15 14:00:00,2026-04-20 14:00:00,Completed,5,28702.72
+BP0595,Stock Replenishment,1,Medium,ERP,2026-04-29 15:00:00,2026-05-05 15:00:00,Completed,5,26944.22
+BP0596,Purchase Request,2,Medium,ERP,2026-03-31 13:00:00,2026-04-07 13:00:00,Completed,5,9624.91
+BP0597,Stock Replenishment,5,Medium,ERP,2026-09-27 12:00:00,2026-10-03 12:00:00,Completed,5,12283.98
+BP0598,Return Request,4,Medium,Portal,2026-01-18 16:00:00,,In Progress,5,3987.46
+BP0599,Stock Replenishment,6,Medium,Portal,2026-08-20 15:00:00,2026-09-10 15:00:00,Completed,5,7268.83
+BP0600,Stock Replenishment,4,Critical,Email,2026-04-06 13:00:00,2026-04-09 13:00:00,Completed,2,5231.53
